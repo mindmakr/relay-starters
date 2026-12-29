@@ -39,7 +39,7 @@ Relay Gateway API (https://api.relay.mindmakr.com)
 
 ## Quickstart
 
-All `@mindmakr/relay-*` packages (`0.1.0-beta.6`) are published publicly on **npmjs.com** — no `.npmrc` or auth token required:
+All `@mindmakr/relay-*` packages are published publicly on **npmjs.com** — no `.npmrc` or auth token required:
 
 ```bash
 cd public-chat-widget

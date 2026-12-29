@@ -2,13 +2,19 @@
   "schemaVersion": "1",
   "name": "ERP Workflow Bridge Starter",
   "slug": "erp-workflow-bridge-starter",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "External ERP/commerce webhook bridge with HMAC-SHA256 verification and correlated Relay fan-out.",
   "appTier": "org_internal",
   "orgId": "org-sbx-replace-me",
   "clientType": "confidential_server",
   "distribution": "internal",
   "pricingModel": "free",
-  "redirectUris": ["relay://erp-bridge/callback"],
-  "allowedScopes": ["orgs:read", "workforce:read", "tasks:write"]
+  "redirectUris": [
+    "relay://erp-bridge/callback"
+  ],
+  "allowedScopes": [
+    "orgs:read",
+    "workforce:read",
+    "tasks:write"
+  ]
 }

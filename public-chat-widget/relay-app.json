@@ -2,14 +2,24 @@
   "schemaVersion": "1",
   "name": "Public Chat Widget Starter",
   "slug": "public-chat-widget-starter",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Minimal outside-in public chat and embeddable website widget built on @mindmakr/relay-app-sdk.",
   "appTier": "org_internal",
   "orgId": "org-sbx-replace-me",
   "clientType": "public_pkce",
   "distribution": "internal",
   "pricingModel": "free",
-  "redirectUris": ["http://127.0.0.1:5180/oauth/callback"],
-  "allowedOrigins": ["http://127.0.0.1:5180"],
-  "allowedScopes": ["openid", "profile", "email", "orgs:read", "workforce:read"]
+  "redirectUris": [
+    "http://127.0.0.1:5180/oauth/callback"
+  ],
+  "allowedOrigins": [
+    "http://127.0.0.1:5180"
+  ],
+  "allowedScopes": [
+    "openid",
+    "profile",
+    "email",
+    "orgs:read",
+    "workforce:read"
+  ]
 }

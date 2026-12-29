@@ -1,6 +1,6 @@
 {
   "name": "@relay-starter/public-chat-widget",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
   "description": "Minimal Lisani-style public chat & embeddable customer widget powered by @mindmakr/relay-app-sdk.",
@@ -10,7 +10,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@mindmakr/relay-app-sdk": "^0.1.0-beta.6"
+    "@mindmakr/relay-app-sdk": "^1.0.0"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

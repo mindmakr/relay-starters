@@ -2,13 +2,19 @@
   "schemaVersion": "1",
   "name": "Durable Agent Box Starter",
   "slug": "durable-agent-box-starter",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Self-hosted crash-resistant AI Agent Box with replay-safe reads and Maker-Checker approval gates.",
   "appTier": "org_internal",
   "orgId": "org-sbx-replace-me",
   "clientType": "confidential_server",
   "distribution": "internal",
   "pricingModel": "free",
-  "redirectUris": ["relay://agent-box/callback"],
-  "allowedScopes": ["orgs:read", "workforce:read", "tasks:write"]
+  "redirectUris": [
+    "relay://agent-box/callback"
+  ],
+  "allowedScopes": [
+    "orgs:read",
+    "workforce:read",
+    "tasks:write"
+  ]
 }
