@@ -1,0 +1,7 @@
+services:
+  agent-box:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./runs:/data/runs
