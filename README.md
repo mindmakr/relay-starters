@@ -10,7 +10,7 @@ Provision an isolated 24-hour sandbox org with an enabled Public Chat department
 curl -sS -X POST https://api.relay.mindmakr.com/v1/onboarding/sandbox | jq .
 ```
 
-Or with the Relay CLI:
+Or with the Relay CLI (published on public npm):
 
 ```bash
 npx @mindmakr/relay-cli sandbox create --write-env .env.sandbox --write-manifest relay-app.json
@@ -37,16 +37,9 @@ Relay Gateway API (https://api.relay.mindmakr.com)
    └── Core Durable Actors (Zero custom business logic inside Relay Core)
 ```
 
-## Installing Beta Packages (GitHub Packages)
+## Quickstart
 
-While packages are in beta (`0.1.0-beta.5`), create a local `.npmrc` inside each starter (never commit tokens):
-
-```ini
-@mindmakr:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${NODE_AUTH_TOKEN}
-```
-
-Then run inside any starter:
+All `@mindmakr/relay-*` packages (`0.1.0-beta.5`) are published publicly on **npmjs.com** — no `.npmrc` or auth token required:
 
 ```bash
 cd public-chat-widget
@@ -55,6 +48,8 @@ npm run typecheck
 npm test
 npm run build
 ```
+
+*(GitHub Packages at `https://npm.pkg.github.com` is also available as an optional mirror.)*
 
 ## Resources
 
